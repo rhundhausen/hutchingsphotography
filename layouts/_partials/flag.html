@@ -1,1 +1,2 @@
-{{- if ne .confirmed true }} <span class="flag">Unconfirmed</span>{{ end -}}
+{{- /* Marks a fact the family has not confirmed. Preview only; visitors never see it. */ -}}
+{{- if and site.Params.preview (ne .confirmed true) }} <span class="flag">Unconfirmed</span>{{ end -}}
