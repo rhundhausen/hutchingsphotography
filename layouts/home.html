@@ -1,0 +1,8 @@
+{{ define "main" }}
+<div class="wrap home-head">
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
+  {{ partial "placeholder.html" (dict "width" 1600 "height" 900) }}
+  <div class="prose">{{ .Content }}</div>
+</div>
+{{ end }}

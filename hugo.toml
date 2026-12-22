@@ -1,0 +1,56 @@
+baseURL = "https://hutchingsphotography.com/"
+locale = "en-US"
+title = "Hutchings Photography"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+# Private notes and source material; also in .gitignore.
+ignoreFiles = ["^research/"]
+
+[params]
+  description = "Hutchings Photography: Richard and Amy Hutchings."
+
+[menus]
+  [[menus.main]]
+    name = "Our Story"
+    pageRef = "/story"
+    weight = 10
+  [[menus.main]]
+    name = "Amy"
+    pageRef = "/amy"
+    weight = 20
+  [[menus.main]]
+    name = "Richard"
+    pageRef = "/richard"
+    weight = 30
+  [[menus.main]]
+    name = "Photography"
+    pageRef = "/photography"
+    weight = 40
+  [[menus.main]]
+    name = "Books"
+    pageRef = "/books"
+    weight = 50
+  [[menus.main]]
+    name = "Film"
+    pageRef = "/film"
+    weight = 60
+  [[menus.main]]
+    name = "Family"
+    pageRef = "/family"
+    weight = 70
+  [[menus.main]]
+    name = "Press"
+    pageRef = "/press"
+    weight = 80
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 90
+
+[imaging]
+  quality = 82
+  resampleFilter = "Lanczos"
+
+[caches.images]
+  dir = ":resourceDir/_gen"
+  maxAge = -1
