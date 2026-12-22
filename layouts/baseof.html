@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.Locale | default "en" }}">
+<html lang="{{ site.Language.Locale | default "en" }}"{{ if .Params.dark }} class="dark"{{ end }}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 </head>
-<body{{ if .Params.dark }} class="dark"{{ end }}>
+<body>
   <a class="skip" href="#main">Skip to content</a>
   {{- if site.Params.preview }}
   <aside class="preview-bar" aria-label="Preview notice">Local preview: includes facts and drafts the family has not confirmed.</aside>

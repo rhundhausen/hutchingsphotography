@@ -4,13 +4,13 @@
   font-family: "Fraunces";
   src: url("/fonts/fraunces-latin-wght-normal.woff2") format("woff2");
   font-weight: 100 900;
-  font-display: swap;
+  font-display: block; /* preloaded, so the wait is short; avoids a visible font swap */
 }
 @font-face {
   font-family: "Inter";
   src: url("/fonts/inter-latin-wght-normal.woff2") format("woff2");
   font-weight: 100 900;
-  font-display: swap;
+  font-display: block; /* preloaded, so the wait is short; avoids a visible font swap */
 }
 
 :root {
@@ -32,7 +32,8 @@
 
 /* --- base ----------------------------------------------------------------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* Keep room for the scrollbar on short pages too, so the menu does not shift between pages. */
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; background: var(--paper); }
 body {
   margin: 0;
   min-height: 100vh;
