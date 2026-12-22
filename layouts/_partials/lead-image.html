@@ -3,12 +3,12 @@
 {{- $imgs := partial "cleared-images.html" .page -}}
 {{- if $imgs -}}
   {{- $img := index $imgs 0 }}
+  {{- if .plain }}{{ partial "picture.html" (dict "img" $img "eager" .eager "sizes" .sizes) }}{{ else }}
 <figure class="lead-image">
   {{ partial "picture.html" (dict "img" $img "eager" .eager "sizes" .sizes) }}
-  {{- if not .plain }}
   <figcaption>{{ with $img.Params.caption }}{{ . }} {{ end }}{{ $img.Params.credit }}</figcaption>
-  {{- end }}
 </figure>
+  {{- end }}
 {{- else -}}
   {{ partial "placeholder.html" (dict "width" .width "height" .height) }}
 {{- end -}}

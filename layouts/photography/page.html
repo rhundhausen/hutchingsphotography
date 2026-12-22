@@ -15,11 +15,11 @@
     {{- end }}
   </ul>
   {{- else }}
-  <div class="gallery-empty">
-    {{ partial "placeholder.html" (dict "width" 1200 "height" 800) }}
-    {{ partial "placeholder.html" (dict "width" 800 "height" 800) }}
-    {{ partial "placeholder.html" (dict "width" 1200 "height" 800) }}
-  </div>
+  <ul class="gallery-empty sheet" aria-hidden="true">
+    {{- range seq 6 }}
+    <li><span class="film"><span class="edge"></span>{{ partial "placeholder.html" (dict "width" 1200 "height" 800) }}</span></li>
+    {{- end }}
+  </ul>
   <p>Photographs will be added here.</p>
   {{- end }}
   <p><a href="{{ "photography/" | relURL }}">All photography</a></p>

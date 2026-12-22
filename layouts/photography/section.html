@@ -2,11 +2,11 @@
 <div class="wrap">
   {{ partial "page-head.html" . }}
   <div class="prose">{{ .Content }}</div>
-  <ul class="collections">
+  <ul class="collections sheet">
     {{- range .Pages.ByWeight }}
     <li>
       <a href="{{ .RelPermalink }}">
-        {{ partial "lead-image.html" (dict "page" . "width" 1200 "height" 800 "plain" true "sizes" "(min-width: 800px) 48vw, 92vw") }}
+        <span class="film"><span class="edge" aria-hidden="true"></span>{{ partial "lead-image.html" (dict "page" . "width" 1200 "height" 800 "plain" true "sizes" "(min-width: 800px) 48vw, 92vw") }}</span>
         <h2>{{ .Title }}</h2>
       </a>
       <p>{{ .Params.summary }}</p>

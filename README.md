@@ -25,7 +25,7 @@ node --test worker/index.test.mjs             # contact form checks, nothing is 
 | `layouts/` | Templates, at the repo root like hutchingsgallery (no separate theme) |
 | `assets/css/main.css` | All styling; color and type settings are at the top |
 | `assets/js/main.js` | The phone menu, photo viewer and contact form |
-| `static/fonts/` | Self-hosted Fraunces and Inter, with their licenses |
+| `static/fonts/` | Self-hosted Archivo and Inter, with their licenses |
 
 ## Confirming a fact
 

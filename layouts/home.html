@@ -1,14 +1,16 @@
 {{ define "main" }}
-<div class="wrap home-head">
-  <h1>{{ .Title }}</h1>
+<div class="hero">
+  {{ partial "lead-image.html" (dict "page" . "width" 2400 "height" 1350 "eager" true "sizes" "100vw") }}
+  <h1 class="wrap"><span>{{ .Title }}</span></h1>
+</div>
+<div class="wrap">
   {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
-  {{ partial "lead-image.html" (dict "page" . "width" 1600 "height" 900 "eager" true "sizes" "(min-width: 1300px) 1240px, 92vw") }}
-  <ol class="chapters">
+  <ol class="chapters sheet">
     {{- range .Params.chapters }}
     {{- $page := site.GetPage .page }}
     <li>
       <a href="{{ $page.RelPermalink }}">
-        {{ partial "lead-image.html" (dict "page" $page "width" 800 "height" 600 "plain" true "sizes" "(min-width: 1000px) 25vw, (min-width: 600px) 45vw, 92vw") }}
+        <span class="film"><span class="edge" aria-hidden="true"></span>{{ partial "lead-image.html" (dict "page" $page "width" 1200 "height" 800 "plain" true "sizes" "(min-width: 1000px) 25vw, (min-width: 600px) 45vw, 92vw") }}</span>
         <h2>{{ .title }}</h2>
       </a>
       <p>{{ .text }}</p>
