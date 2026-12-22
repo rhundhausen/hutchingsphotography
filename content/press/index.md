@@ -1,6 +1,6 @@
 ---
 title: "Press"
-description: "Articles and interviews."
+description: "Articles and interviews about Richard and Amy Hutchings."
+lede: "Articles and interviews."
+layout: press
 ---
-
-This page is being prepared.
