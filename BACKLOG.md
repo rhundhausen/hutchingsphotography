@@ -21,4 +21,6 @@ Work still to do. The questions for the family are in the private notes, not her
 - [ ] Sorting on the Film page, if the list needs it. It is grouped by year now.
 - [ ] Link back to this site from hutchingsgallery.com.
 - [ ] Before moving DNS to Cloudflare, copy the domain's existing mail (MX and TXT) records.
+- [ ] Photographs still wanted: Richard's portrait, the two of them together, *Sesame Street*, book
+  covers. Larger originals of the current photos would be sharper; most came from Facebook.
 - [ ] Get the family's approval before the site goes live.
