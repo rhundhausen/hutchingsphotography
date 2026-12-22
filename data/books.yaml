@@ -56,8 +56,9 @@
   year: 1999
   publisher: "Scholastic"
   isbn: "9780590638401"
-  authors: ["Amy Hutchings"]
-  photographer: ""
+  cover: "covers/our-school-workers.jpg"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
   description: ""
   source: "Open Library or bookseller record"
   publish: true
