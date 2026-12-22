@@ -1,2 +1,20 @@
-# Only facts the family has confirmed. The repo is public: unconfirmed rows go in private/data/press.yaml.
-[]
+# Shown on the site. "publish: true" means well sourced but not yet checked by the family;
+# change confirmed to true once they have. Weaker leads stay in private/data/press.yaml.
+- title: "The Casting Director: Amy (Applebaum) Hutchings '70"
+  outlet: "Pace University"
+  date: "2023-01-05"
+  url: "https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70"
+  kind: "article"
+  people: ["Amy"]
+  source: "https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70"
+  publish: true
+  confirmed: false
+- title: "Casting director Amy Hutchings and photographer Richard Hutchings"
+  outlet: "Correct Me If I'm Norm, episode 18"
+  date: "2021-12-31"
+  url: "https://correct-me-if-im-norm.podcast.radiofreerhinecliff.org/episodes/casting-director-amy-and-photographer-richard-hutchings"
+  kind: "podcast"
+  people: ["Amy", "Richard"]
+  source: "https://correct-me-if-im-norm.podcast.radiofreerhinecliff.org/episodes/casting-director-amy-and-photographer-richard-hutchings"
+  publish: true
+  confirmed: false

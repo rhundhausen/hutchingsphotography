@@ -1,2 +1,192 @@
-# Only facts the family has confirmed. The repo is public: unconfirmed rows go in private/data/books.yaml.
-[]
+# Shown on the site. "publish: true" means well sourced but not yet checked by the family;
+# change confirmed to true once they have. Weaker leads stay in private/data/books.yaml.
+- title: "When the Wind Blows"
+  year: 2002
+  publisher: "Scholastic (Cartwheel)"
+  isbn: "9780439223553"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Our Day at the Seashore"
+  year: 2001
+  publisher: "Scholastic (Cartwheel)"
+  isbn: "9780439223539"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
+  description: "Two families explore the shore and its animals."
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Christmas Lights"
+  year: 2001
+  publisher: "Scholastic"
+  isbn: "9780439223546"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Growing Apples and Pumpkins"
+  year: 2001
+  publisher: "Scholastic"
+  isbn: "9780439223522"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "The Toy Maker"
+  year: 2000
+  publisher: "Scott Foresman"
+  isbn: "9780673613103"
+  authors: ["Amy Hutchings"]
+  photographer: "Richard Hutchings"
+  description: "A 16-page leveled reader."
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Our School Workers"
+  year: 1999
+  publisher: "Scholastic"
+  isbn: "9780590638401"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "The Gummy Candy Counting Book"
+  year: 1997
+  publisher: "Scholastic (Cartwheel)"
+  isbn: "9780590341271"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
+  description: "A counting book."
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Picking Apples & Pumpkins"
+  year: 1994
+  publisher: "Scholastic (Cartwheel)"
+  isbn: "9780590484565"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
+  description: "A family day at an orchard in New Jersey."
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Firehouse Dog"
+  year: 1993
+  publisher: "Scholastic (Cartwheel)"
+  isbn: "9780590468466"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: "Richard Hutchings"
+  description: "A day with Hooper, a Dalmatian who lives at a Brooklyn firehouse."
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at a Horse Farm?"
+  year: 2008
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9780836892741"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at a TV Station?"
+  year: 2008
+  publisher: "Weekly Reader"
+  isbn: "9781433900709"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at an Amusement Park?"
+  year: 2008
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9781433900730"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at a Party Store?"
+  year: 2009
+  publisher: "Weekly Reader"
+  isbn: "9780836892772"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at a Supermarket?"
+  year: 2009
+  publisher: "Weekly Reader"
+  isbn: "9781433900693"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at a Vet's Office?"
+  year: 2009
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9781433900716"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "What Happens at an Airport?"
+  year: 2009
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9781433900723"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Goods and Services (Big Book)"
+  year: 2012
+  publisher: "Benchmark Education"
+  isbn: "9781450957236"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "Our Needs and Wants (Big Book)"
+  year: 2012
+  publisher: "Benchmark Education"
+  isbn: "9781450957243"
+  authors: ["Amy Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "From Pine Tree to Pizza Box (Big Book)"
+  year: 2012
+  publisher: "Benchmark Education"
+  isbn: "9781450957250"
+  authors: ["Amy Hutchings", "Richard Hutchings"]
+  photographer: ""
+  description: ""
+  source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false

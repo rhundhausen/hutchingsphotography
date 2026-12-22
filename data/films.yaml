@@ -1,2 +1,128 @@
-# Only facts the family has confirmed. The repo is public: unconfirmed rows go in private/data/films.yaml.
-[]
+# Shown on the site. "publish: true" means well sourced but not yet checked by the family;
+# change confirmed to true once they have. Weaker leads stay in private/data/films.yaml.
+- title: "Parachute"
+  year: 2024
+  amy_role: "Background casting director"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Alone Together"
+  year: 2022
+  amy_role: "Background casting director"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "The Hating Game"
+  year: 2021
+  amy_role: "Casting"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Rogue Hostage"
+  year: 2021
+  amy_role: "Background casting director"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "The Secret Diary of an Exchange Student"
+  year: 2021
+  amy_role: "Casting producer"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Ted K"
+  year: 2021
+  amy_role: "Casting"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Driveways"
+  year: 2020
+  amy_role: "Local casting"
+  richard_role: "Still photographer, location scout"
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "I'm Thinking of Ending Things"
+  year: 2020
+  amy_role: "Extras casting"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Crypto"
+  year: 2019
+  amy_role: "Extras casting"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Skin"
+  year: 2019
+  amy_role: "Extras casting"
+  richard_role: "Still photographer"
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "The Dead Don't Die"
+  year: 2019
+  amy_role: "Casting"
+  richard_role: ""
+  source: "https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70"
+  publish: true
+  confirmed: false
+- title: "Furlough"
+  year: 2018
+  amy_role: "Casting director"
+  richard_role: "Still photographer, assistant location manager"
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "The Miseducation of Cameron Post"
+  year: 2018
+  amy_role: ""
+  richard_role: "Still photographer"
+  source: "https://www.themoviedb.org/person/2170662-richard-hutchings"
+  publish: true
+  confirmed: false
+- title: "Then Came You"
+  year: 2018
+  amy_role: "Extras and local casting"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Cold in July"
+  year: 2014
+  amy_role: "Extras casting"
+  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "Bachelorette"
+  year: 2012
+  amy_role: "Background casting"
+  richard_role: ""
+  source: "https://querycreative.com/projects/hutchings/accolades"
+  publish: true
+  confirmed: false
+- title: "Liberal Arts"
+  year: 2012
+  amy_role: "Casting"
+  richard_role: ""
+  source: "https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70"
+  publish: true
+  confirmed: false
+- title: "Why Stop Now"
+  year: 2012
+  amy_role: "Background casting"
+  richard_role: ""
+  source: "https://querycreative.com/projects/hutchings/accolades"
+  publish: true
+  confirmed: false

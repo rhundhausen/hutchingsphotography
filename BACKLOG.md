@@ -13,6 +13,8 @@ Work still to do. The questions for the family are in the private notes, not her
 
 ## Open items
 
+- [ ] Family check of the rows marked `confirmed: false` in `data/books.yaml`, `data/films.yaml` and
+  `data/press.yaml`. They are published from public sources.
 - [ ] Family review of all page copy. It is based on the studio's older website.
 - [ ] Keep IPTC copyright data in published photos. Hugo drops it when resizing, so this needs an
   extra build step. Credits are shown on the page.
