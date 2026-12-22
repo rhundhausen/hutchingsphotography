@@ -2,49 +2,49 @@
 # change confirmed to true once they have. Weaker leads stay in private/data/films.yaml.
 - title: "Parachute"
   year: 2024
+  director: "Brittany Snow"
   amy_role: "Background casting director"
-  richard_role: ""
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "Alone Together"
   year: 2022
+  director: "Katie Holmes"
   amy_role: "Background casting director"
-  richard_role: ""
-  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
-  publish: true
-  confirmed: false
-- title: "The Hating Game"
-  year: 2021
-  amy_role: "Casting"
-  richard_role: ""
-  family: ["Peter Hutchings, director"]
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "Rogue Hostage"
   year: 2021
+  director: "Jon Keeyes"
   amy_role: "Background casting director"
-  richard_role: ""
-  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
-  publish: true
-  confirmed: false
-- title: "The Secret Diary of an Exchange Student"
-  year: 2021
-  amy_role: "Casting producer"
-  richard_role: ""
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "Ted K"
   year: 2021
+  director: "Tony Stone"
   amy_role: "Casting"
-  richard_role: ""
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "The Hating Game"
+  year: 2021
+  director: "Peter Hutchings"
+  amy_role: "Casting"
+  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  publish: true
+  confirmed: false
+- title: "The Secret Diary of an Exchange Student"
+  year: 2021
+  director: "Bruno Garotti"
+  amy_role: "Casting producer"
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "Driveways"
   year: 2020
+  director: "Andrew Ahn"
   amy_role: "Local casting"
   richard_role: "Still photographer, location scout"
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
@@ -52,20 +52,21 @@
   confirmed: false
 - title: "I'm Thinking of Ending Things"
   year: 2020
+  director: "Charlie Kaufman"
   amy_role: "Extras casting"
-  richard_role: ""
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "Crypto"
   year: 2019
+  director: "John Stalberg Jr."
   amy_role: "Extras casting"
-  richard_role: ""
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "Skin"
   year: 2019
+  director: "Guy Nattiv"
   amy_role: "Extras casting"
   richard_role: "Still photographer"
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
@@ -73,13 +74,14 @@
   confirmed: false
 - title: "The Dead Don't Die"
   year: 2019
+  director: "Jim Jarmusch"
   amy_role: "Casting"
-  richard_role: ""
   source: "https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70"
   publish: true
   confirmed: false
 - title: "Furlough"
   year: 2018
+  director: "Laurie Collyer"
   amy_role: "Casting director"
   richard_role: "Still photographer, assistant location manager"
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
@@ -87,46 +89,130 @@
   confirmed: false
 - title: "The Miseducation of Cameron Post"
   year: 2018
-  amy_role: ""
+  director: "Desiree Akhavan"
   richard_role: "Still photographer"
   source: "https://www.themoviedb.org/person/2170662-richard-hutchings"
   publish: true
   confirmed: false
 - title: "Then Came You"
   year: 2018
+  director: "Peter Hutchings"
   amy_role: "Extras and local casting"
-  richard_role: ""
-  family: ["Peter Hutchings, director", "Spencer Hutchings, composer"]
+  family: ["Spencer Hutchings, composer"]
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
+- title: "The Outcasts"
+  year: 2017
+  director: "Peter Hutchings"
+  amy_role: "Background casting, when it was titled The Outskirts"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "Almost There (TV series)"
+  year: 2016
+  director: "Jace Alexander"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "Approaching the Unknown"
+  year: 2016
+  director: "Mark Elijah Rosenberg"
+  amy_role: "Background casting, when it was titled Ad Inexplorata"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "I Dream Too Much"
+  year: 2016
+  director: "Katie Cokinos"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "Codes of Conduct (HBO pilot)"
+  year: 2015
+  director: "Steve McQueen"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "The Sisterhood of Night"
+  year: 2015
+  director: "Caryn Waechter"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
 - title: "Cold in July"
   year: 2014
+  director: "Jim Mickle"
   amy_role: "Extras casting"
-  richard_role: ""
-  source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
+  source: "Amy Hutchings Casting credit list"
   publish: true
-  confirmed: false
+  confirmed: true
+- title: "Mahjong and the West"
+  year: 2014
+  director: "Joseph Muszynski"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "Small Miracles (TV)"
+  year: 2014
+  director: "Moshe Mones"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "Sacrilege (Yeah Yeah Yeahs music video)"
+  year: 2013
+  director: "Megaforce"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
 - title: "Bachelorette"
   year: 2012
+  director: "Leslye Headland"
   amy_role: "Background casting"
-  richard_role: ""
   family: ["Jacob Hutchings, still photographer"]
-  source: "https://querycreative.com/projects/hutchings/accolades"
+  source: "Amy Hutchings Casting credit list"
   publish: true
-  confirmed: false
+  confirmed: true
 - title: "Liberal Arts"
   year: 2012
+  director: "Josh Radnor"
   amy_role: "Casting"
-  richard_role: ""
-  source: "https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70"
+  source: "Amy Hutchings Casting credit list"
   publish: true
-  confirmed: false
+  confirmed: true
 - title: "Why Stop Now"
   year: 2012
+  director: "Phil Dorling and Ron Nyswaner"
   amy_role: "Background casting"
-  richard_role: ""
   family: ["Spencer Hutchings, composer"]
-  source: "https://querycreative.com/projects/hutchings/accolades"
+  source: "Amy Hutchings Casting credit list"
   publish: true
-  confirmed: false
+  confirmed: true
+- title: "Katie Fforde TV films for ZDF, Germany: Back to Life, Hidden Memories, Paradise Fields, Fire and Ice"
+  year: 0
+  director: "Helmut Metzger"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "One Armed Man"
+  year: 0
+  director: "Tim Guinee"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
+- title: "Xmas Wonder of NY (ZDF, Germany)"
+  year: 0
+  director: "Felix Herzogenrath"
+  amy_role: "Casting"
+  source: "Amy Hutchings Casting credit list"
+  publish: true
+  confirmed: true
