@@ -5,15 +5,18 @@ Work still to do. The questions for the family are in the private notes, not her
 ## Phases
 
 - [x] 1. Scaffold: layout, menu, styles, 404 page, placeholders
-- [ ] 2. Data files, and the Books, Film, Press and Our Story pages
-- [ ] 3. Profiles and home page
-- [ ] 4. Photography collections, image pipeline and lightbox
-- [ ] 5. Contact form, deployment, crawler blocking, analytics and SEO
+- [x] 2. Data files, and the Books, Film, Press and Our Story pages
+- [x] 3. Profiles and home page
+- [x] 4. Photography collections, image pipeline and lightbox
+- [ ] 5. Contact form and SEO are built. Deployment and the Cloudflare settings are left (README, "Going live")
 - [ ] 6. Approved content, accessibility and performance checks
 
 ## Open items
 
-- [ ] Check the Wayback Machine for the older studio websites.
+- [ ] Family review of all page copy. It is based on the studio's older website.
+- [ ] Keep IPTC copyright data in published photos. Hugo drops it when resizing, so this needs an
+  extra build step. Credits are shown on the page.
+- [ ] Sorting on the Film page, if the list needs it. It is grouped by year now.
+- [ ] Link back to this site from hutchingsgallery.com.
 - [ ] Before moving DNS to Cloudflare, copy the domain's existing mail (MX and TXT) records.
-- [ ] Decide which unconfirmed facts may sit in committed data files, because the repo is public.
 - [ ] Get the family's approval before the site goes live.
