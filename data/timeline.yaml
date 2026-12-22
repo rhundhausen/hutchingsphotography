@@ -1,4 +1,4 @@
-# Only facts the family has confirmed. The repo is public: unconfirmed rows go in private/data/timeline.yaml.
+# "publish: true" with "confirmed: false" means the event is sourced but its date is approximate. The repo is public: unconfirmed rows go in private/data/timeline.yaml.
 # These come from the studio's own older website and from the family. "order" sets the sequence.
 - order: 10
   year: "Mid-1960s"
@@ -8,12 +8,12 @@
 - order: 20
   year: "1970s"
   title: "Sesame Street"
-  body: "Richard shoots promotion stills and on-air photography for *Sesame Street*, and stories for its magazine. More work for the Children's Television Workshop follows."
+  body: "Richard and Amy both work for *Sesame Street*. Amy is part of the original production crew, and stays for the show's first 12 seasons. Richard takes most of the on-air photography and the color pictures of its celebrity guests."
   confirmed: true
 - order: 30
   year: "1980s"
   title: "Hutchings Photography grows"
-  body: "Amy leaves her career in television production to join Richard, and they turn the company toward educational publishing."
+  body: "With a growing family, they move to Westchester. Amy leaves television production to join Richard, and they turn the company toward educational publishing."
   confirmed: true
 - order: 40
   year: "Late 1980s"
@@ -25,13 +25,25 @@
   title: "Benchmark Education"
   body: "Benchmark Education begins producing classroom materials, and uses hundreds of original and stock images from Hutchings Photography."
   confirmed: true
+- order: 45
+  year: "Around 1990"
+  title: "Eureeka's Castle"
+  body: "Amy returns to television as associate director of the Nickelodeon show."
+  publish: true
+  confirmed: false
 - order: 60
   year: "The studio years"
   title: "New Rochelle"
   body: "For years the studio was in New Rochelle, New York: 2,000 square feet on the top floor of a landmark building, among the schools and families who appear in the pictures."
   confirmed: true
+- order: 75
+  year: "Around 2012"
+  title: "Casting"
+  body: "Amy brings her experience in television and photography to casting films."
+  publish: true
+  confirmed: false
 - order: 80
   year: "Today"
   title: "Rhinebeck"
-  body: "The studio is now in Rhinebeck, New York. Richard and Amy work in film: Amy as a casting director, Richard doing promotional photography."
+  body: "The studio is now in Rhinebeck, New York. Richard and Amy work in film: Amy as a casting director, Richard doing promotional photography. Amy serves on the board of the Hudson Valley Film Commission."
   confirmed: true

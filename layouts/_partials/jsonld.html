@@ -1,6 +1,6 @@
 {{- /* Structured data for search engines. Only confirmed facts. */ -}}
 {{- with .Params.person }}
-{{- $d := dict "@context" "https://schema.org" "@type" "Person" "name" $.Title "jobTitle" .jobTitle "url" $.Permalink "worksFor" (dict "@type" "Organization" "name" site.Title "url" site.BaseURL) }}
+{{- $d := dict "@context" "https://schema.org" "@type" "Person" "name" $.Title "jobTitle" .jobTitle "sameAs" (.sameAs | default slice) "url" $.Permalink "worksFor" (dict "@type" "Organization" "name" site.Title "url" site.BaseURL) }}
 <script type="application/ld+json">{{ $d | jsonify | safeJS }}</script>
 {{- end }}
 {{- if eq .Layout "books" }}

@@ -10,7 +10,7 @@
     {{- $page := site.GetPage .page }}
     <li>
       <a href="{{ $page.RelPermalink }}">
-        <span class="film"><span class="edge" aria-hidden="true"></span>{{ partial "lead-image.html" (dict "page" $page "width" 1200 "height" 800 "plain" true "sizes" "(min-width: 1000px) 25vw, (min-width: 600px) 45vw, 92vw") }}</span>
+        <span class="film"><span class="edge" aria-hidden="true"></span>{{ partial "lead-image.html" (dict "page" (site.GetPage (.image_from | default .page)) "name" .image "width" 1200 "height" 800 "plain" true "sizes" "(min-width: 1000px) 25vw, (min-width: 600px) 45vw, 92vw") }}</span>
         <h2>{{ .title }}</h2>
       </a>
       <p>{{ .text }}</p>

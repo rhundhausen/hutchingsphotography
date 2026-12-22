@@ -128,6 +128,10 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.45; color: var(-
 .film .edge::after { content: counter(frame) "A"; }
 .film img, .film .placeholder { width: 100%; aspect-ratio: 3 / 2 !important; object-fit: cover; }
 .film img { transition: filter .25s; }
+.film img { object-position: 50% 25%; }
+.hero img { object-position: 50% 40%; }
+blockquote { margin: 0 0 2rem; padding-left: 1.25rem; border-left: 4px solid var(--accent); }
+blockquote p { margin-bottom: .5rem; }
 a:hover .film img { filter: brightness(1.12); }
 @media (prefers-reduced-motion: reduce) { .film img { transition: none; } }
 

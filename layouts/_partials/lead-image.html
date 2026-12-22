@@ -3,6 +3,10 @@
 {{- $imgs := partial "cleared-images.html" .page -}}
 {{- if $imgs -}}
   {{- $img := index $imgs 0 }}
+  {{- with .name }}
+    {{- $found := where $imgs "Name" . }}
+    {{- if not $found }}{{ errorf "Lead image not found or not cleared: %s" . }}{{ else }}{{ $img = index $found 0 }}{{ end }}
+  {{- end }}
   {{- if .plain }}{{ partial "picture.html" (dict "img" $img "eager" .eager "sizes" .sizes) }}{{ else }}
 <figure class="lead-image">
   {{ partial "picture.html" (dict "img" $img "eager" .eager "sizes" .sizes) }}

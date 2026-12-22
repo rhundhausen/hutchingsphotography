@@ -4,4 +4,4 @@ description: "Photographs by Richard Hutchings and Hutchings Photography: televi
 lede: "Television, classrooms, books and film."
 ---
 
-At last count on the studio's older website, Richard and Amy had published well over 80,000 images, at least 15,000 of them from their stock collection.
+Together Richard and Amy have produced more than 100,000 published photographs. These are a few of them.
