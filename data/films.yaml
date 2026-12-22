@@ -35,7 +35,6 @@
 - title: "The Hating Game"
   link: "https://www.imdb.com/title/tt8718158/"
   year: 2021
-  director: "Peter Hutchings"
   amy_role: "Casting"
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
@@ -110,16 +109,13 @@
 - title: "Then Came You"
   link: "https://www.imdb.com/title/tt4859168/"
   year: 2018
-  director: "Peter Hutchings"
   amy_role: "Extras and local casting"
-  family: ["Spencer Hutchings, composer"]
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
 - title: "The Outcasts"
   link: "https://www.imdb.com/title/tt2597760/"
   year: 2017
-  director: "Peter Hutchings"
   amy_role: "Background casting, when it was titled The Outskirts"
   source: "Amy Hutchings Casting credit list"
   publish: true
@@ -198,7 +194,6 @@
   year: 2012
   director: "Leslye Headland"
   amy_role: "Background casting"
-  family: ["Jacob Hutchings, still photographer"]
   source: "Amy Hutchings Casting credit list"
   publish: true
   confirmed: true
@@ -215,7 +210,6 @@
   year: 2012
   director: "Phil Dorling and Ron Nyswaner"
   amy_role: "Background casting"
-  family: ["Spencer Hutchings, composer"]
   source: "Amy Hutchings Casting credit list"
   publish: true
   confirmed: true

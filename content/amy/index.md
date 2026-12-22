@@ -22,4 +22,9 @@ In the 1980s she joined her husband, Richard, at Hutchings Photography, and they
 
 She then brought all of that experience to [casting films](/film/), as Amy Hutchings Casting. She is known for finding local people for productions shooting in the Hudson Valley, and she serves on the board of the Hudson Valley Film Commission, where she looks after community relations and outreach.
 
+## Interviews
+
+- [The Casting Director: Amy (Applebaum) Hutchings '70](https://www.pace.edu/news/casting-director-amy-applebaum-hutchings-70), Pace University, January 2023
+- [Amy and Richard on *Correct Me If I'm Norm*](https://correct-me-if-im-norm.podcast.radiofreerhinecliff.org/episodes/casting-director-amy-and-photographer-richard-hutchings), podcast, December 2021
+
 Find Amy on [Facebook](https://www.facebook.com/AmyHutchingsCasting) and [IMDb](https://www.imdb.com/name/nm1097386/).

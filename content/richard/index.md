@@ -29,4 +29,10 @@ Today he works in [film](/film/) and [portraits](/photography/film-and-actors/),
 
 Richard studied at Brigham Young University and Idaho State College. In New York he took graduate courses in writing, economics and psychology at The New School, from 1968 to 1973, and completed New York University's summer film workshop in 1975.
 
+His father was the watercolorist LaVere Hutchings, whose paintings are at [hutchingsgallery.com](https://hutchingsgallery.com/).
+
+## Interview
+
+- [Amy and Richard on *Correct Me If I'm Norm*](https://correct-me-if-im-norm.podcast.radiofreerhinecliff.org/episodes/casting-director-amy-and-photographer-richard-hutchings), podcast, December 2021
+
 Find Richard on [Facebook](https://www.facebook.com/p/Richard-Hutchings-Photography-100063523298773/).

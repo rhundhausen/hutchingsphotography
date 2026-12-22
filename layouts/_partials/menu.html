@@ -1,8 +1,0 @@
-{{- /* Main menu items, without pages whose data file has nothing to show yet. */ -}}
-{{- $items := slice -}}
-{{- range site.Menus.main -}}
-  {{- $show := true -}}
-  {{- with .Params }}{{ with .needs }}{{ $show = gt (len (partial "rows.html" .)) 0 }}{{ end }}{{ end -}}
-  {{- if $show }}{{ $items = $items | append . }}{{ end -}}
-{{- end -}}
-{{- return $items -}}

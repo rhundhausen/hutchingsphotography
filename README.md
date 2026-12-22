@@ -19,7 +19,7 @@ node --test worker/index.test.mjs             # contact form checks, nothing is 
 | --- | --- |
 | `hugo.toml` | Site settings and the menu |
 | `content/` | One folder per page |
-| `data/` | Books, films, press, timeline and clients: everything the site shows |
+| `data/` | Books, films, timeline and clients: everything the site shows |
 | `private/` | Unconfirmed facts and draft copy. Ignored by git, shown only in the preview |
 | `worker/` | The Cloudflare Worker for the contact form, and its checks |
 | `layouts/` | Templates, at the repo root like hutchingsgallery (no separate theme) |
@@ -33,7 +33,7 @@ A row in `data/` is shown when it has `confirmed: true` (the family has checked 
 `publish: true` (well sourced, not checked yet; its `source` says where it came from). Once the
 family approves a row, set `confirmed: true`. To take one down, delete it.
 
-Weaker leads are in `private/data/<file>.yaml`. When one is settled, move its row to `data/`. Press joins the menu once it has a confirmed row.
+Weaker leads are in `private/data/<file>.yaml`. When one is settled, move its row to `data/`.
 
 Book covers go in `assets/covers/`, with `cover: "covers/<name>.jpg"` on the book's row.
 A film's `link` makes its title a link, usually to IMDb.

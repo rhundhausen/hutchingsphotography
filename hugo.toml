@@ -48,17 +48,6 @@ ignoreFiles = ["^research/"]
     pageRef = "/film"
     weight = 60
   [[menus.main]]
-    name = "Family"
-    pageRef = "/family"
-    weight = 70
-  [[menus.main]]
-    name = "Press"
-    pageRef = "/press"
-    weight = 80
-    # Left out of the menus until data/press.yaml has a confirmed row.
-    [menus.main.params]
-      needs = "press"
-  [[menus.main]]
     name = "Contact"
     pageRef = "/contact"
     weight = 90

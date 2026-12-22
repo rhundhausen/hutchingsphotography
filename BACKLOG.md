@@ -5,7 +5,7 @@ Work still to do. The questions for the family are in the private notes, not her
 ## Phases
 
 - [x] 1. Scaffold: layout, menu, styles, 404 page, placeholders
-- [x] 2. Data files, and the Books, Film, Press and Our Story pages
+- [x] 2. Data files, and the Books, Film and Our Story pages
 - [x] 3. Profiles and home page
 - [x] 4. Photography collections, image pipeline and lightbox
 - [ ] 5. Contact form and SEO are built. Deployment and the Cloudflare settings are left (README, "Going live")
@@ -13,8 +13,8 @@ Work still to do. The questions for the family are in the private notes, not her
 
 ## Open items
 
-- [ ] Family check of the rows marked `confirmed: false` in `data/books.yaml`, `data/films.yaml` and
-  `data/press.yaml`. They are published from public sources.
+- [ ] Family check of the rows marked `confirmed: false` in `data/books.yaml` and
+  `data/films.yaml`. They are published from public sources.
 - [ ] Family review of all page copy. It is based on the studio's older website.
 - [ ] Keep IPTC copyright data in published photos. Hugo drops it when resizing, so this needs an
   extra build step. Credits are shown on the page.
