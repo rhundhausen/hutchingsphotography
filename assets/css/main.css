@@ -178,7 +178,7 @@ a:hover .film img { filter: brightness(1.12); }
 
 /* --- books, film, press --------------------------------------------------- */
 .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 3rem 2rem; margin-top: 3rem; }
-.shelf img { width: 100%; }
+.shelf img { width: 100%; aspect-ratio: 4 / 5; object-fit: scale-down; background: var(--surface); }
 .shelf h2 { margin: 1rem 0 .3rem; font-size: 1.375rem; }
 .shelf p { margin: 0 0 .5rem; }
 summary { padding: .4rem 0; cursor: pointer; }

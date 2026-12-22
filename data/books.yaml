@@ -14,6 +14,7 @@
   year: 2001
   publisher: "Scholastic (Cartwheel)"
   isbn: "9780439223539"
+  cover: "covers/our-day-at-the-seashore.jpg"
   authors: ["Amy Hutchings", "Richard Hutchings"]
   photographer: "Richard Hutchings"
   description: "Two families explore the shore and its animals."
@@ -64,6 +65,7 @@
   year: 1997
   publisher: "Scholastic (Cartwheel)"
   isbn: "9780590341271"
+  cover: "covers/gummy-candy-counting-book.jpg"
   authors: ["Amy Hutchings", "Richard Hutchings"]
   photographer: "Richard Hutchings"
   description: "A counting book."
@@ -74,6 +76,7 @@
   year: 1994
   publisher: "Scholastic (Cartwheel)"
   isbn: "9780590484565"
+  cover: "covers/picking-apples-and-pumpkins.jpg"
   authors: ["Amy Hutchings", "Richard Hutchings"]
   photographer: "Richard Hutchings"
   description: "A family day at an orchard in New Jersey."
@@ -84,6 +87,7 @@
   year: 1993
   publisher: "Scholastic (Cartwheel)"
   isbn: "9780590468466"
+  cover: "covers/firehouse-dog.jpg"
   authors: ["Amy Hutchings", "Richard Hutchings"]
   photographer: "Richard Hutchings"
   description: "A day with Hooper, a Dalmatian who lives at a Brooklyn firehouse."
