@@ -18,6 +18,7 @@
   year: 2021
   amy_role: "Casting"
   richard_role: ""
+  family: ["Peter Hutchings, director"]
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
@@ -95,6 +96,7 @@
   year: 2018
   amy_role: "Extras and local casting"
   richard_role: ""
+  family: ["Peter Hutchings, director", "Spencer Hutchings, composer"]
   source: "https://www.themoviedb.org/person/2046276-amy-hutchings"
   publish: true
   confirmed: false
@@ -109,6 +111,7 @@
   year: 2012
   amy_role: "Background casting"
   richard_role: ""
+  family: ["Jacob Hutchings, still photographer"]
   source: "https://querycreative.com/projects/hutchings/accolades"
   publish: true
   confirmed: false
@@ -123,6 +126,7 @@
   year: 2012
   amy_role: "Background casting"
   richard_role: ""
+  family: ["Spencer Hutchings, composer"]
   source: "https://querycreative.com/projects/hutchings/accolades"
   publish: true
   confirmed: false
