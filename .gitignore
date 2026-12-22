@@ -19,3 +19,6 @@ __pycache__/
 .env*
 .wrangler/
 node_modules/
+
+# Unconfirmed facts and draft copy, shown only in the local preview.
+/private/

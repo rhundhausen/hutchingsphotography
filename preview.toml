@@ -1,0 +1,28 @@
+# Local preview with unconfirmed facts and drafts:
+#   hugo server --config hugo.toml,preview.toml
+# The production build never loads this file, so it cannot see the private folder.
+[params]
+  preview = true
+
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "private/data"
+    target = "data/private"
+  [[module.mounts]]
+    source = "private/drafts"
+    target = "assets/drafts"
