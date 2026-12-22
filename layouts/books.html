@@ -2,7 +2,13 @@
 <div class="wrap">
   {{ partial "page-head.html" . }}
   <div class="prose">{{ .Content }}</div>
-  {{- with sort (partial "rows.html" "books") "year" "desc" }}
+  {{- $own := slice }}{{ $photo := slice }}
+  {{- range sort (partial "rows.html" "books") "year" "desc" }}
+    {{- if in (delimit (.authors | default slice) " ") "Hutchings" }}{{ $own = $own | append . }}{{ else }}{{ $photo = $photo | append . }}{{ end }}
+  {{- end }}
+  {{- range $group := slice (dict "title" "Amy and Richard's books" "rows" $own) (dict "title" "Photographed by Richard" "rows" $photo) }}
+  {{- with $group.rows }}
+  <h2 class="shelf-title">{{ $group.title }}</h2>
   <ul class="shelf">
     {{- range . }}
     <li>
@@ -14,7 +20,7 @@
       {{- else }}
       {{ partial "placeholder.html" (dict "width" 400 "height" 500) }}
       {{- end }}
-      <h2>{{ .title }}</h2>
+      <h3>{{ .title }}</h3>
       <p>{{ .year }} · {{ .publisher }}{{ partial "flag.html" . }}</p>
       <details>
         <summary>Details<span class="sr"> of {{ .title }}</span></summary>
@@ -28,6 +34,7 @@
     </li>
     {{- end }}
   </ul>
+  {{- end }}
   {{- end }}
 </div>
 {{ end }}

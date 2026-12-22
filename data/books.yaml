@@ -82,7 +82,7 @@
   cover: "covers/picking-apples-and-pumpkins.jpg"
   authors: ["Amy Hutchings", "Richard Hutchings"]
   photographer: "Richard Hutchings"
-  description: "A family day at an orchard in New Jersey."
+  description: "A family day at an orchard in New Jersey. Also published in Spanish, as Vamos a recoger manzanas y calabazas."
   source: "Open Library or bookseller record"
   publish: true
   confirmed: false
@@ -205,5 +205,101 @@
   photographer: ""
   description: ""
   source: "Open Library or bookseller record"
+  publish: true
+  confirmed: false
+- title: "This Is My Truck"
+  year: 2009
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9780836892550"
+  cover: "covers/this-is-my-truck.jpg"
+  authors: ["Amanda Hudson"]
+  photographer: "Richard Hutchings"
+  description: "From the Our Toys series: sorting and classifying."
+  source: "LibraryThing photographer credit"
+  publish: true
+  confirmed: false
+- title: "This Is My Book"
+  year: 2009
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9780836892543"
+  cover: "covers/this-is-my-book.jpg"
+  authors: ["Amanda Hudson"]
+  photographer: "Richard Hutchings"
+  description: "From the Our Toys series: sorting and classifying."
+  source: "LibraryThing photographer credit"
+  publish: true
+  confirmed: false
+- title: "This Is My Bear"
+  year: 2009
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9780836892536"
+  cover: "covers/this-is-my-bear.jpg"
+  authors: ["Amanda Hudson"]
+  photographer: "Richard Hutchings"
+  description: "From the Our Toys series: opposites."
+  source: "LibraryThing photographer credit"
+  publish: true
+  confirmed: false
+- title: "This Is My Ball"
+  year: 2009
+  publisher: "Gareth Stevens / Weekly Reader"
+  isbn: "9780836892529"
+  cover: "covers/this-is-my-ball.jpg"
+  authors: ["Amanda Hudson"]
+  photographer: "Richard Hutchings"
+  description: "From the Our Toys series: colors."
+  source: "LibraryThing photographer credit"
+  publish: true
+  confirmed: false
+- title: "How to Rake Leaves"
+  year: 2002
+  publisher: "Scott Foresman"
+  isbn: "9780673613295"
+  cover: "covers/how-to-rake-leaves.jpg"
+  authors: ["Susan McCloskey"]
+  photographer: "Richard Hutchings"
+  description: "A leveled reader."
+  source: "Open Library record, photographer credit"
+  publish: true
+  confirmed: false
+- title: "Sabotage Rock"
+  year: 1989
+  publisher: "Scholastic"
+  isbn: "9780590351973"
+  authors: ["Rose Blue"]
+  photographer: "Richard Hutchings"
+  description: ""
+  source: "Open Library record, photographer credit"
+  publish: true
+  confirmed: false
+- title: "The Boy from Dimension Five"
+  year: 1989
+  publisher: "Scholastic"
+  isbn: "9780590352178"
+  authors: ["Robert Juhren"]
+  photographer: "Richard Hutchings"
+  description: "A Sprint Library book."
+  source: "Open Library record, photographer credit"
+  publish: true
+  confirmed: false
+- title: "Cheap Skates"
+  year: 1989
+  publisher: "Scholastic"
+  isbn: "9780590351584"
+  authors: ["George Shea"]
+  photographer: "Richard Hutchings"
+  description: ""
+  source: "Open Library record, photographer credit"
+  publish: true
+  confirmed: false
+- title: "The Big Find"
+  year: 1978
+  publisher: "Bowmar/Noble and Creative Education"
+  isbn: "9780837235301"
+  cover: "covers/the-big-find.jpg"
+  authors: ["Eve Bunting"]
+  photographer: "Richard Hutchings"
+  description: "Two friends discover how different they are after they become partners in crime."
+  source: "Open Library record, photographer credit"
   publish: true
   confirmed: false
