@@ -1,6 +1,7 @@
 # Shown on the site. "publish: true" means well sourced but not yet checked by the family;
 # change confirmed to true once they have. Weaker leads stay in private/data/films.yaml.
 - title: "Parachute"
+  link: "https://www.imdb.com/title/tt21057800/"
   year: 2024
   director: "Brittany Snow"
   amy_role: "Background casting director"
@@ -8,6 +9,7 @@
   publish: true
   confirmed: false
 - title: "Alone Together"
+  link: "https://www.imdb.com/title/tt14584284/"
   year: 2022
   director: "Katie Holmes"
   amy_role: "Background casting director"
@@ -15,6 +17,7 @@
   publish: true
   confirmed: false
 - title: "Rogue Hostage"
+  link: "https://www.imdb.com/title/tt13067292/"
   year: 2021
   director: "Jon Keeyes"
   amy_role: "Background casting director"
@@ -22,6 +25,7 @@
   publish: true
   confirmed: false
 - title: "Ted K"
+  link: "https://www.imdb.com/title/tt8128276/"
   year: 2021
   director: "Tony Stone"
   amy_role: "Casting"
@@ -29,6 +33,7 @@
   publish: true
   confirmed: false
 - title: "The Hating Game"
+  link: "https://www.imdb.com/title/tt8718158/"
   year: 2021
   director: "Peter Hutchings"
   amy_role: "Casting"
@@ -36,6 +41,7 @@
   publish: true
   confirmed: false
 - title: "The Secret Diary of an Exchange Student"
+  link: "https://www.imdb.com/title/tt11594766/"
   year: 2021
   director: "Bruno Garotti"
   amy_role: "Casting producer"
@@ -43,6 +49,7 @@
   publish: true
   confirmed: false
 - title: "Driveways"
+  link: "https://www.imdb.com/title/tt9318280/"
   year: 2020
   director: "Andrew Ahn"
   amy_role: "Local casting"
@@ -51,6 +58,7 @@
   publish: true
   confirmed: false
 - title: "I'm Thinking of Ending Things"
+  link: "https://www.imdb.com/title/tt7939766/"
   year: 2020
   director: "Charlie Kaufman"
   amy_role: "Extras casting"
@@ -58,6 +66,7 @@
   publish: true
   confirmed: false
 - title: "Crypto"
+  link: "https://www.imdb.com/title/tt8563452/"
   year: 2019
   director: "John Stalberg Jr."
   amy_role: "Extras casting"
@@ -65,6 +74,7 @@
   publish: true
   confirmed: false
 - title: "Skin"
+  link: "https://www.imdb.com/title/tt6043142/"
   year: 2019
   director: "Guy Nattiv"
   amy_role: "Extras casting"
@@ -73,6 +83,7 @@
   publish: true
   confirmed: false
 - title: "The Dead Don't Die"
+  link: "https://www.imdb.com/title/tt8695030/"
   year: 2019
   director: "Jim Jarmusch"
   amy_role: "Casting"
@@ -80,6 +91,7 @@
   publish: true
   confirmed: false
 - title: "Furlough"
+  link: "https://www.imdb.com/title/tt5291792/"
   year: 2018
   director: "Laurie Collyer"
   amy_role: "Casting director"
@@ -88,6 +100,7 @@
   publish: true
   confirmed: false
 - title: "The Miseducation of Cameron Post"
+  link: "https://www.imdb.com/title/tt6257174/"
   year: 2018
   director: "Desiree Akhavan"
   richard_role: "Still photographer"
@@ -95,6 +108,7 @@
   publish: true
   confirmed: false
 - title: "Then Came You"
+  link: "https://www.imdb.com/title/tt4859168/"
   year: 2018
   director: "Peter Hutchings"
   amy_role: "Extras and local casting"
@@ -103,6 +117,7 @@
   publish: true
   confirmed: false
 - title: "The Outcasts"
+  link: "https://www.imdb.com/title/tt2597760/"
   year: 2017
   director: "Peter Hutchings"
   amy_role: "Background casting, when it was titled The Outskirts"
@@ -110,6 +125,7 @@
   publish: true
   confirmed: true
 - title: "Almost There (TV series)"
+  link: "https://www.themoviedb.org/tv/66202-almost-there"
   year: 2016
   director: "Jace Alexander"
   amy_role: "Casting"
@@ -117,6 +133,7 @@
   publish: true
   confirmed: true
 - title: "Approaching the Unknown"
+  link: "https://www.imdb.com/title/tt2674430/"
   year: 2016
   director: "Mark Elijah Rosenberg"
   amy_role: "Background casting, when it was titled Ad Inexplorata"
@@ -124,6 +141,7 @@
   publish: true
   confirmed: true
 - title: "I Dream Too Much"
+  link: "https://www.imdb.com/title/tt3474978/"
   year: 2016
   director: "Katie Cokinos"
   amy_role: "Casting"
@@ -138,6 +156,7 @@
   publish: true
   confirmed: true
 - title: "The Sisterhood of Night"
+  link: "https://www.imdb.com/title/tt1015471/"
   year: 2015
   director: "Caryn Waechter"
   amy_role: "Casting"
@@ -145,6 +164,7 @@
   publish: true
   confirmed: true
 - title: "Cold in July"
+  link: "https://www.imdb.com/title/tt1179031/"
   year: 2014
   director: "Jim Mickle"
   amy_role: "Extras casting"
@@ -152,6 +172,7 @@
   publish: true
   confirmed: true
 - title: "Mahjong and the West"
+  link: "https://www.imdb.com/title/tt3321770/"
   year: 2014
   director: "Joseph Muszynski"
   amy_role: "Casting"
@@ -173,6 +194,7 @@
   publish: true
   confirmed: true
 - title: "Bachelorette"
+  link: "https://www.imdb.com/title/tt1920849/"
   year: 2012
   director: "Leslye Headland"
   amy_role: "Background casting"
@@ -181,6 +203,7 @@
   publish: true
   confirmed: true
 - title: "Liberal Arts"
+  link: "https://www.imdb.com/title/tt1872818/"
   year: 2012
   director: "Josh Radnor"
   amy_role: "Casting"
@@ -188,6 +211,7 @@
   publish: true
   confirmed: true
 - title: "Why Stop Now"
+  link: "https://www.imdb.com/title/tt1853643/"
   year: 2012
   director: "Phil Dorling and Ron Nyswaner"
   amy_role: "Background casting"

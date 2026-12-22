@@ -36,6 +36,7 @@ family approves a row, set `confirmed: true`. To take one down, delete it.
 Weaker leads are in `private/data/<file>.yaml`. When one is settled, move its row to `data/`. Press joins the menu once it has a confirmed row.
 
 Book covers go in `assets/covers/`, with `cover: "covers/<name>.jpg"` on the book's row.
+A film's `link` makes its title a link, usually to IMDb.
 
 ## Adding a photograph
 
