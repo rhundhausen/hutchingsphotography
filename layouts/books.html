@@ -1,0 +1,33 @@
+{{ define "main" }}
+<div class="wrap">
+  {{ partial "page-head.html" . }}
+  <div class="prose">{{ .Content }}</div>
+  {{- with sort (partial "rows.html" "books") "year" "desc" }}
+  <ul class="shelf">
+    {{- range . }}
+    <li>
+      {{- $cover := "" }}
+      {{- with .cover }}{{ $cover = resources.Get . }}{{ if not $cover }}{{ errorf "Book cover not found: assets/%s" . }}{{ end }}{{ end }}
+      {{- with $cover }}
+      {{- $c := .Fit "400x500 webp" }}
+      <img src="{{ $c.RelPermalink }}" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="" loading="lazy">
+      {{- else }}
+      {{ partial "placeholder.html" (dict "width" 400 "height" 500) }}
+      {{- end }}
+      <h2>{{ .title }}</h2>
+      <p>{{ .year }} · {{ .publisher }}{{ partial "flag.html" . }}</p>
+      <details>
+        <summary>Details<span class="sr"> of {{ .title }}</span></summary>
+        {{ with .description }}<p>{{ . }}</p>{{ end }}
+        <dl>
+          {{ with .authors }}<dt>Written by</dt><dd>{{ delimit . ", " " and " }}</dd>{{ end }}
+          {{ with .photographer }}<dt>Photographs by</dt><dd>{{ . }}</dd>{{ end }}
+          {{ with .isbn }}<dt>ISBN</dt><dd>{{ . }}</dd>{{ end }}
+        </dl>
+      </details>
+    </li>
+    {{- end }}
+  </ul>
+  {{- end }}
+</div>
+{{ end }}

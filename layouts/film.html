@@ -1,0 +1,28 @@
+{{ define "main" }}
+<div class="wrap">
+  {{ partial "page-head.html" . }}
+  <div class="prose">{{ .Content }}</div>
+  {{- $rows := partial "rows.html" "films" }}
+  {{- $years := slice }}
+  {{- range $rows }}{{ $years = $years | append (int (.year | default 0)) }}{{ end }}
+  {{- range $y := sort (uniq $years) "value" "desc" }}
+  <section class="film-year">
+    <h2>{{ if $y }}{{ $y }}{{ else }}Year to confirm{{ end }}</h2>
+    <ul>
+      {{- range $rows }}
+      {{- if eq (int (.year | default 0)) $y }}
+      <li>
+        <h3>{{ with .link }}<a href="{{ . }}">{{ end }}{{ .title }}{{ with .link }}</a>{{ end }}{{ partial "flag.html" . }}</h3>
+        <p>
+          {{- with .amy_role }}<span>Amy: {{ . }}</span>{{ end }}
+          {{- with .richard_role }}<span>Richard: {{ . }}</span>{{ end }}
+          {{- range .family }}<span>{{ . }}</span>{{ end -}}
+        </p>
+      </li>
+      {{- end }}
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

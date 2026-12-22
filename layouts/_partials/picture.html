@@ -1,0 +1,14 @@
+{{- /* Responsive WebP image with a JPEG fallback.
+       Usage: partial "picture.html" (dict "img" . "sizes" "100vw" "eager" true) */ -}}
+{{- $img := .img -}}
+{{- $set := slice -}}
+{{- range slice 480 800 1200 1600 2000 -}}
+  {{- if lt . $img.Width }}{{ $r := $img.Resize (printf "%dx webp" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) }}{{ end -}}
+{{- end -}}
+{{- $full := $img.Process "webp" -}}
+{{- if le $img.Width 2000 }}{{ $set = $set | append (printf "%s %dw" $full.RelPermalink $full.Width) }}{{ end -}}
+{{- $jpg := $img.Fit "1200x1200 jpg" -}}
+<picture>
+  <source type="image/webp" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes | default "100vw" }}">
+  <img src="{{ $jpg.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $img.Params.alt }}"{{ if not .eager }} loading="lazy"{{ end }} decoding="async">
+</picture>

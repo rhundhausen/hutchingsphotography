@@ -7,7 +7,20 @@ disableKinds = ["taxonomy", "term", "rss"]
 ignoreFiles = ["^research/"]
 
 [params]
-  description = "Hutchings Photography: Richard and Amy Hutchings."
+  description = "Hutchings Photography: Richard and Amy Hutchings. Children's and educational publishing, television, books and film."
+  # Set to true when Richard and Amy have approved the site. Until then search engines are told
+  # not to list it.
+  launched = false
+  # Set to true once the four Worker secrets are in place (see README, "Contact form").
+  # While false, the form is shown switched off and nothing can be sent.
+  contactFormLive = false
+  # Cloudflare Turnstile site key (public by design). Needed before the form goes live.
+  turnstileSiteKey = ""
+
+# Never copy original image files into the published site; only resized, cleared versions go out.
+[[cascade]]
+  [cascade.build]
+    publishResources = false
 
 [menus]
   [[menus.main]]
@@ -42,6 +55,9 @@ ignoreFiles = ["^research/"]
     name = "Press"
     pageRef = "/press"
     weight = 80
+    # Left out of the menus until data/press.yaml has a confirmed row.
+    [menus.main.params]
+      needs = "press"
   [[menus.main]]
     name = "Contact"
     pageRef = "/contact"

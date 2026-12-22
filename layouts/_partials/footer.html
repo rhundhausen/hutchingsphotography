@@ -3,7 +3,7 @@
     <p class="footer-name">{{ site.Title }}</p>
     <nav aria-label="Footer">
       <ul>
-        {{- range site.Menus.main }}
+        {{- range partial "menu.html" . }}
         <li><a href="{{ .URL }}">{{ .Name }}</a></li>
         {{- end }}
       </ul>

@@ -1,0 +1,11 @@
+{{- /* Draft copy from private/drafts/<name>.md. Only the preview can see that folder.
+       Usage: partial "draft.html" (dict "page" . "name" "amy") */ -}}
+{{- $page := .page -}}
+{{- if and site.Params.preview .name -}}
+  {{- with resources.Get (printf "drafts/%s.md" .name) }}
+<aside class="draft prose">
+  <p><span class="flag">Draft, unconfirmed</span></p>
+  {{ $page.RenderString (dict "display" "block") .Content }}
+</aside>
+  {{- end -}}
+{{- end -}}

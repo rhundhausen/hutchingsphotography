@@ -1,0 +1,27 @@
+{{ define "main" }}
+<article class="wrap">
+  {{ partial "page-head.html" . }}
+  <div class="prose">{{ .Content }}</div>
+  {{- with partial "cleared-images.html" . }}
+  <ul class="gallery" data-lightbox>
+    {{- range . }}
+    {{- $big := .Fit "2000x2000 webp" }}
+    <li style="--ratio: {{ div (float .Width) .Height }}">
+      <figure>
+        <a href="{{ $big.RelPermalink }}">{{ partial "picture.html" (dict "img" . "sizes" "(min-width: 900px) 40vw, 92vw") }}</a>
+        <figcaption>{{ with .Params.caption }}{{ . }} {{ end }}{{ with .Params.year }}{{ . }}. {{ end }}<span>{{ .Params.credit }}</span></figcaption>
+      </figure>
+    </li>
+    {{- end }}
+  </ul>
+  {{- else }}
+  <div class="gallery-empty">
+    {{ partial "placeholder.html" (dict "width" 1200 "height" 800) }}
+    {{ partial "placeholder.html" (dict "width" 800 "height" 800) }}
+    {{ partial "placeholder.html" (dict "width" 1200 "height" 800) }}
+  </div>
+  <p>Photographs will be added here.</p>
+  {{- end }}
+  <p><a href="{{ "photography/" | relURL }}">All photography</a></p>
+</article>
+{{ end }}

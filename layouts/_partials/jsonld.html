@@ -1,0 +1,12 @@
+{{- /* Structured data for search engines. Only confirmed facts. */ -}}
+{{- with .Params.person }}
+{{- $d := dict "@context" "https://schema.org" "@type" "Person" "name" $.Title "jobTitle" .jobTitle "url" $.Permalink "worksFor" (dict "@type" "Organization" "name" site.Title "url" site.BaseURL) }}
+<script type="application/ld+json">{{ $d | jsonify | safeJS }}</script>
+{{- end }}
+{{- if eq .Layout "books" }}
+{{- range where (hugo.Data.books | default slice) "confirmed" true }}
+{{- $authors := slice }}{{ range .authors }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end }}
+{{- $d := dict "@context" "https://schema.org" "@type" "Book" "name" .title "isbn" .isbn "datePublished" (string .year) "publisher" (dict "@type" "Organization" "name" .publisher) "author" $authors }}
+<script type="application/ld+json">{{ $d | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}

@@ -1,0 +1,14 @@
+{{- /* First cleared image of a page, with its credit, or a gray block.
+       Usage: partial "lead-image.html" (dict "page" . "width" 1600 "height" 900 "eager" true "sizes" "100vw") */ -}}
+{{- $imgs := partial "cleared-images.html" .page -}}
+{{- if $imgs -}}
+  {{- $img := index $imgs 0 }}
+<figure class="lead-image">
+  {{ partial "picture.html" (dict "img" $img "eager" .eager "sizes" .sizes) }}
+  {{- if not .plain }}
+  <figcaption>{{ with $img.Params.caption }}{{ . }} {{ end }}{{ $img.Params.credit }}</figcaption>
+  {{- end }}
+</figure>
+{{- else -}}
+  {{ partial "placeholder.html" (dict "width" .width "height" .height) }}
+{{- end -}}

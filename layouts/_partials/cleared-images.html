@@ -1,0 +1,16 @@
+{{- /* The images in a page's folder that may be shown. An image needs an entry under "resources"
+       in the page's front matter, with cleared: true, a credit and alt text. Anything not cleared
+       is skipped; a cleared image with something missing stops the build. */ -}}
+{{- $page := . -}}
+{{- $out := slice -}}
+{{- range .Resources.ByType "image" -}}
+  {{- if eq .Params.cleared true -}}
+    {{- $where := printf "%s in %s" .Name $page.File.Dir -}}
+    {{- if not (strings.TrimSpace (.Params.credit | default "")) }}{{ errorf "Cleared image has no credit: %s" $where }}{{ end -}}
+    {{- if not (strings.TrimSpace (.Params.alt | default "")) }}{{ errorf "Cleared image has no alt text: %s" $where }}{{ end -}}
+    {{- if not (strings.TrimSpace (.Params.rights_holder | default "")) }}{{ errorf "Cleared image has no rights_holder: %s" $where }}{{ end -}}
+    {{- if or (gt .Width 2400) (gt .Height 2400) }}{{ errorf "Image is over 2400px, resize it first: %s" $where }}{{ end -}}
+    {{- $out = $out | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

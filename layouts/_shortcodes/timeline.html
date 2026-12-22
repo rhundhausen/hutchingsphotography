@@ -1,0 +1,9 @@
+<ol class="timeline">
+{{- range sort (partial "rows.html" "timeline") "order" }}
+  <li>
+    <p class="period">{{ .year }}</p>
+    <h2>{{ .title }}{{ partial "flag.html" . }}</h2>
+    <p>{{ .body | markdownify }}</p>
+  </li>
+{{- end }}
+</ol>

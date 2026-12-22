@@ -8,6 +8,14 @@
   <meta name="description" content="{{ $desc | plainify | truncate 160 }}">
   <meta property="og:title" content="{{ .Title }}">
   <meta property="og:description" content="{{ $desc | plainify | truncate 160 }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  {{- with partial "cleared-images.html" . }}{{ with (index . 0).Fit "1200x1200 jpg" }}
+  <meta property="og:image" content="{{ .Permalink }}">{{ end }}{{ end }}
+  <meta name="robots" content="{{ if not site.Params.launched }}noindex, {{ end }}noai, noimageai">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{- partial "jsonld.html" . }}
   <script>document.documentElement.classList.add("js")</script>
   <link rel="preload" href="{{ "fonts/fraunces-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ "fonts/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
@@ -15,13 +23,19 @@
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 </head>
-<body>
+<body{{ if .Params.dark }} class="dark"{{ end }}>
   <a class="skip" href="#main">Skip to content</a>
+  {{- if site.Params.preview }}
+  <aside class="preview-bar" aria-label="Preview notice">Local preview: includes facts and drafts the family has not confirmed.</aside>
+  {{- end }}
   {{ partial "header.html" . }}
   <main id="main" tabindex="-1">
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
+  {{- if and (eq .RelPermalink ("contact/" | relURL)) site.Params.contactFormLive }}
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" defer></script>
+  {{- end }}
   {{- $js := resources.Get "js/main.js" | js.Build (dict "minify" true) | fingerprint }}
   <script src="{{ $js.RelPermalink }}" defer></script>
 </body>

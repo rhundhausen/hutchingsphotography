@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="wrap">
+  {{ partial "page-head.html" . }}
+  <div class="prose">{{ .Content }}</div>
+  <ul class="collections">
+    {{- range .Pages.ByWeight }}
+    <li>
+      <a href="{{ .RelPermalink }}">
+        {{ partial "lead-image.html" (dict "page" . "width" 1200 "height" 800 "plain" true "sizes" "(min-width: 800px) 48vw, 92vw") }}
+        <h2>{{ .Title }}</h2>
+      </a>
+      <p>{{ .Params.summary }}</p>
+    </li>
+    {{- end }}
+  </ul>
+  {{ partial "draft.html" (dict "page" . "name" "photography") }}
+</div>
+{{ end }}

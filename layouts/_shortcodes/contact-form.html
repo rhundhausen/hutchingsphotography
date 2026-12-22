@@ -1,0 +1,27 @@
+{{- /* Contact form. Posts to the Worker at /api/contact (worker/index.js), which sends it on
+       through Resend. The recipients are a server-side secret and never appear here. */ -}}
+{{- $live := site.Params.contactFormLive -}}
+{{- $key := site.Params.turnstileSiteKey -}}
+{{- if and $live (not $key) }}{{ errorf "contactFormLive is on but turnstileSiteKey is empty in hugo.toml" }}{{ end -}}
+{{- if not $live }}
+<p class="notice">The contact form is not switched on yet. Please check back soon.</p>
+{{- end }}
+<form class="contact-form" method="post" action="/api/contact" data-contact>
+  <fieldset{{ if not $live }} disabled{{ end }}>
+    <legend class="sr">Your message</legend>
+    <p class="cf-error" role="alert" data-cf-error hidden></p>
+    <label>Your name<input name="name" type="text" autocomplete="name" maxlength="120" required></label>
+    <label>Your email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+    <label>Subject (optional)<input name="subject" type="text" maxlength="160"></label>
+    <label>Message<textarea name="message" rows="8" maxlength="5000" required></textarea></label>
+    {{- /* For bots: people never see this field. */}}
+    <div class="cf-trap" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <input type="hidden" name="t" value="">
+    {{- if $live }}
+    <div data-turnstile data-sitekey="{{ $key }}"></div>
+    <noscript><p>This form needs JavaScript, to check that you are not a robot. Please turn it on and reload the page.</p></noscript>
+    {{- end }}
+    <button class="btn" type="submit">Send message</button>
+  </fieldset>
+</form>
+<p class="notice" data-cf-sent tabindex="-1" hidden>Thank you. Your message has been sent. If you asked a question, we will write back to the address you gave.</p>

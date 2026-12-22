@@ -2,7 +2,23 @@
 <div class="wrap home-head">
   <h1>{{ .Title }}</h1>
   {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
-  {{ partial "placeholder.html" (dict "width" 1600 "height" 900) }}
-  <div class="prose">{{ .Content }}</div>
+  {{ partial "lead-image.html" (dict "page" . "width" 1600 "height" 900 "eager" true "sizes" "(min-width: 1300px) 1240px, 92vw") }}
+  <ol class="chapters">
+    {{- range .Params.chapters }}
+    {{- $page := site.GetPage .page }}
+    <li>
+      <a href="{{ $page.RelPermalink }}">
+        {{ partial "lead-image.html" (dict "page" $page "width" 800 "height" 600 "plain" true "sizes" "(min-width: 1000px) 25vw, (min-width: 600px) 45vw, 92vw") }}
+        <h2>{{ .title }}</h2>
+      </a>
+      <p>{{ .text }}</p>
+    </li>
+    {{- end }}
+  </ol>
+  {{- with first 1 (sort (partial "rows.html" "films") "year" "desc") }}
+  {{- range . }}
+  <p class="latest"><strong>Latest film:</strong> <a href="{{ "film/" | relURL }}">{{ .title }}</a>{{ with .year }} ({{ . }}){{ end }}{{ partial "flag.html" . }}</p>
+  {{- end }}
+  {{- end }}
 </div>
 {{ end }}

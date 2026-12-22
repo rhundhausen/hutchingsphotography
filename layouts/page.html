@@ -1,9 +1,17 @@
 {{ define "main" }}
 <article class="wrap">
-  <header class="page-head">
-    <h1>{{ .Title }}</h1>
-    {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
-  </header>
+  {{ partial "page-head.html" . }}
+  {{- if .Params.person }}
+  <div class="profile">
+    <div>{{ partial "lead-image.html" (dict "page" . "width" 800 "height" 1000 "eager" true "sizes" "(min-width: 800px) 380px, 92vw") }}</div>
+    <div>
+      <div class="prose">{{ .Content }}</div>
+      {{ partial "draft.html" (dict "page" . "name" .File.ContentBaseName) }}
+    </div>
+  </div>
+  {{- else }}
   <div class="prose">{{ .Content }}</div>
+  {{ partial "draft.html" (dict "page" . "name" .File.ContentBaseName) }}
+  {{- end }}
 </article>
 {{ end }}

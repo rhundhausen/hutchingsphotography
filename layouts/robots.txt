@@ -1,0 +1,10 @@
+# AI training crawlers are not welcome. Cloudflare blocks them too.
+{{- range slice "Amazonbot" "anthropic-ai" "Applebot-Extended" "Bytespider" "CCBot" "ClaudeBot" "cohere-ai" "Diffbot" "FacebookBot" "Google-Extended" "GPTBot" "ImagesiftBot" "Meta-ExternalAgent" "Omgilibot" "PerplexityBot" "Timpibot" }}
+User-agent: {{ . }}
+{{- end }}
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

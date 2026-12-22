@@ -1,0 +1,5 @@
+<header class="page-head">
+  {{ with .Params.period }}<p class="period">{{ . }}</p>{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
+</header>

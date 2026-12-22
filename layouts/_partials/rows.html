@@ -1,0 +1,11 @@
+{{- /* Rows of a data file (books, films, press, timeline). Production: confirmed rows only.
+       Preview (preview.toml): also every unconfirmed row, public or private. */ -}}
+{{- $all := index hugo.Data . | default slice -}}
+{{- if site.Params.preview -}}
+  {{- with hugo.Data.private }}{{ range index . $ }}{{ $all = $all | append . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $rows := slice -}}
+{{- range $all -}}
+  {{- if or (eq .confirmed true) site.Params.preview }}{{ $rows = $rows | append . }}{{ end -}}
+{{- end -}}
+{{- return $rows -}}
