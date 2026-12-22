@@ -7,11 +7,10 @@ person:
   sameAs:
     - "https://www.facebook.com/p/Richard-Hutchings-Photography-100063523298773/"
 resources:
-  - src: "museum-drawers.jpg"
+  - src: "richard-hutchings.jpg"
     params:
-      alt: "A woman studying specimens among open drawers in a museum collection"
-      caption: "Among the museum drawers."
-      credit: "Photograph by Richard Hutchings"
+      alt: "Richard Hutchings outdoors in the sun, with a white beard and a patterned shirt"
+      credit: "Self-portrait by Richard Hutchings"
       rights_holder: "Richard Hutchings"
       cleared: true
 ---
