@@ -1,0 +1,21 @@
+/public/
+/resources/_gen/
+.hugo_build.lock
+Thumbs.db
+desktop.ini
+
+# Private working notes: family details and unconfirmed facts. Never committed.
+/DESIGN.md
+/design-document.md
+/RESEARCH.md
+/research/
+
+# Python bytecode caches
+__pycache__/
+*.pyc
+
+# Local Worker secrets for wrangler dev
+.dev.vars*
+.env*
+.wrangler/
+node_modules/
