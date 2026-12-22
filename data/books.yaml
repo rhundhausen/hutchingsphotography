@@ -37,6 +37,7 @@
   year: 2001
   publisher: "Scholastic"
   isbn: "9780439223522"
+  cover: "covers/growing-apples-and-pumpkins.jpg"
   authors: ["Amy Hutchings", "Richard Hutchings"]
   photographer: "Richard Hutchings"
   description: ""
@@ -267,6 +268,7 @@
   year: 1989
   publisher: "Scholastic"
   isbn: "9780590351973"
+  cover: "covers/sabotage-rock.jpg"
   authors: ["Rose Blue"]
   photographer: "Richard Hutchings"
   description: ""
@@ -287,6 +289,7 @@
   year: 1989
   publisher: "Scholastic"
   isbn: "9780590351584"
+  cover: "covers/cheap-skates.jpg"
   authors: ["George Shea"]
   photographer: "Richard Hutchings"
   description: ""
