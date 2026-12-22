@@ -23,6 +23,7 @@ Work still to do. The questions for the family are in the private notes, not her
 - [ ] Before moving DNS to Cloudflare, copy the domain's existing mail (MX and TXT) records.
 - [ ] Photographs still wanted: the two of them together, *Sesame Street*, book
   covers. Larger originals of the current photos would be sharper; most came from Facebook.
-- [ ] Book covers: 15 of 19 are missing, and the four in place are only 180 pixels wide. Scans or
-  photos of the family's own copies would be best.
+- [ ] Book covers: still missing for *When the Wind Blows*, *Christmas Lights*, *Growing Apples and
+  Pumpkins* and *Our School Workers*. The five Scholastic and Scott Foresman covers in place are
+  small. Scans or photos of the family's own copies would be best.
 - [ ] Get the family's approval before the site goes live.
