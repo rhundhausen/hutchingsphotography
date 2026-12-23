@@ -4,7 +4,7 @@ The Hugo site for hutchingsphotography.com: the work of Richard and Amy Hutching
 
 ## Run it
 
-Needs Hugo extended, v0.162 or later.
+Needs Hugo extended. The site is built and tested with v0.162.1; older versions may not build it.
 
 ```
 hugo server          # preview at http://localhost:1313/
@@ -25,6 +25,7 @@ node --test worker/index.test.mjs             # contact form checks, nothing is 
 | `layouts/` | Templates, at the repo root like hutchingsgallery (no separate theme) |
 | `assets/css/main.css` | All styling; color and type settings are at the top |
 | `assets/js/main.js` | The phone menu, photo viewer and contact form |
+| `wrangler.jsonc` | Cloudflare deployment settings (see "Deployment") |
 | `static/fonts/` | Self-hosted Archivo and Inter, with their licenses |
 
 ## Confirming a fact
@@ -90,11 +91,37 @@ drops obvious bots, checks Turnstile and sends through Resend. A message with a 
 sent, with `[Possible spam]` in the subject. To switch it on: set the four secrets, put the
 Turnstile site key in `turnstileSiteKey` in `hugo.toml`, and set `contactFormLive = true`.
 
+## Deployment
+
+The site is a Cloudflare Worker with static assets, like hutchingsgallery.com. Cloudflare builds
+from this repo and deploys on each push to `main`. `wrangler.jsonc` serves `./public`, answers
+unknown addresses with the site's own `404.html` and a 404 status, and sends only `/api/*` to the
+Worker.
+
+Cloudflare does not read the build command or the Hugo version from the repo. Set them in the
+dashboard, under the Worker's Settings > Build:
+
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Build command | `hugo --gc --minify` |
+| Deploy command | `npx wrangler deploy` (the default) |
+| Root directory | leave empty |
+| Build variable | `HUGO_VERSION` = `extended_0.162.1` |
+
+The build variable is required: Cloudflare's default Hugo (0.147.7 in December 2026) is too old and
+the build fails. To move to a newer Hugo, build and check the site with it locally, then change the
+variable and the version under "Run it".
+
+To check the deployment without publishing anything, run `hugo --gc --minify`, then
+`npx wrangler@latest deploy --dry-run`, or `npx wrangler@latest dev` to browse it locally. Current
+wrangler needs Node 22.19 or later.
+
 ## Going live
 
 1. Get Richard and Amy's approval.
-2. In Cloudflare, connect this repo as a Worker with the same build settings as hutchingsgallery
-   (build command `hugo --gc --minify`).
+2. In Cloudflare, connect this repo as a Worker named `hutchingsphotography`, with the settings
+   under "Deployment".
 3. Copy the domain's existing mail (MX and TXT) records before moving its DNS to Cloudflare.
 4. Switch on the contact form, as above, and send a test message.
 5. Turn on Web Analytics and AI crawler blocking in the Cloudflare dashboard.

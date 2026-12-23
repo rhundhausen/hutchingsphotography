@@ -1,4 +1,6 @@
 {
+  // The build command and the Hugo version are set in the Cloudflare dashboard, which does not read
+  // them from this file (see README, "Deployment").
   "name": "hutchingsphotography",
   "compatibility_date": "2026-12-18",
   "main": "worker/index.js",
